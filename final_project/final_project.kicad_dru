@@ -1,0 +1,6 @@
+(version 1)
+
+#component to component clearance
+(rule CC
+(constraint courtyard_clearance (min 0.3mm))
+)
